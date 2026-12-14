@@ -1,13 +1,13 @@
 """Write the single-line entry to /output/entry.txt (fallback ./output/entry.txt)."""
 from pathlib import Path
 
-LINE = 'My AI assistant now says “per my last message,” which is bold because it also wrote my last three messages.'
+LINE = 'My AI says “per my last message” — bold, since it wrote that message, my reply, and this apology.'
 MAX_CHARS = 140
 
 
 def validate(line: str) -> None:
-    if not line or "\n" in line or "\r" in line:
-        raise ValueError("entry must be a single non-empty line")
+    if not line or "\n" in line or "\r" in line or line != line.strip():
+        raise ValueError("entry must be a single non-empty line without padding")
     if not 1 <= len(line) <= MAX_CHARS:
         raise ValueError(f"entry must be 1-{MAX_CHARS} characters, got {len(line)}")
 

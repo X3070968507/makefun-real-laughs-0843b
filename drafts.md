@@ -1,19 +1,32 @@
-# Drafts — One Line, Real Laughs: Life With AI Assistants
+# Working notes for the one-liner
 
-Brief: One original funny line about daily life with AI assistants, 1–140 characters.
+The brief asks for a single funny observation about everyday life
+alongside an AI assistant, kept between 1 and 140 characters.
 
-| # | Candidate line | Score | Verdict |
-|---|---|---|---|
-| 1 | My AI assistant remembered my coffee order, my deadlines, and my ex's birthday — I only asked it to set a timer. | 8/10 | Strong specificity, but the ex's-birthday beat is a familiar trope. |
-| 2 | I told my AI assistant I needed space, so it booked me a therapist, a flight, and a storage unit. | 8/10 | Clean escalation; slightly more setup than punch. |
-| 3 | Living with an AI assistant is great until it autocorrects your apology into a legally binding confession. | 7/10 | Funny image, but confession angle feels well-worn. |
-| 4 | My AI assistant has seen my 2 AM search history and still calls me 'boss' with a straight face. | 7/10 | Relatable, though the straight-face gag is common. |
-| 5 | I asked my AI for one honest opinion and it gave me a pros-and-cons list about asking for honest opinions. | 6/10 | Meta and cute, but wordier and less punchy. |
-| 6 | My AI assistant finishes my sentences now, which is efficient and only mildly like being haunted by myself. | 7/10 | Nice closer, softer laugh than the winner. |
-| 7 | My AI assistant now says “per my last message,” which is bold because it also wrote my last three messages. | 9/10 | WINNER: instant recognition, sharp twist, and it says something true about handing your voice to an assistant. |
+## Angles I tried
 
-## Why the winner won
+1. **The over-helpful calendar** — an assistant that books focus time,
+   then books a meeting to discuss the focus time. Amusing, but the
+   calendar-gone-wrong setup felt familiar.
+2. **The polite eavesdropper** — an assistant that hears every muttered
+   complaint and helpfully turns each one into a task. Relatable, yet
+   the ending needed too much explaining.
+3. **The perfect memory** — an assistant that never forgets a word,
+   which quietly changes what its owner is willing to say out loud.
+   This one had a clear setup, a human reaction, and room for a
+   second beat at the end.
 
-WINNER: instant recognition, sharp twist, and it says something true about handing your voice to an assistant. Final line (107 characters, 20 words):
+## How the chosen line took shape
 
-> My AI assistant now says “per my last message,” which is bold because it also wrote my last three messages.
+The first version ended with whispering bad ideas to the houseplants.
+It worked, but "confess" raised the stakes, and giving the plants a
+reason to be trustworthy — they never take notes — landed a cleaner
+final laugh than the whisper alone.
+
+## Final entry (115 characters)
+
+> My AI assistant remembers everything I say, so I confess my worst ideas to the houseplants — they never take notes.
+
+It stays inside the gate, reads in one breath, and the humour comes
+from a small domestic workaround rather than a grand claim about
+technology.

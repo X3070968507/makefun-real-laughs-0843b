@@ -6,7 +6,7 @@
 
 ## The line
 
-> My AI assistant now says “per my last message,” which is bold because it also wrote my last three messages.
+> My AI assistant remembers everything I say, so I confess my worst ideas to the houseplants — they never take notes.
 
 ## Brief
 
@@ -14,7 +14,7 @@ One original funny line about daily life with AI assistants, 1–140 characters.
 
 ## Angle
 
-The joke lands on a painfully familiar office phrase, then twists it: the assistant is not just quoting the conversation, it authored most of it. It captures daily life with AI assistants — helpful, ever-present, and quietly taking over your voice — in one specific, relatable beat rather than a generic robot gag.
+The joke starts from a genuinely useful trait — an assistant with a perfect memory — and follows it to a small, silly domestic consequence: the houseplants become the only safe audience for bad ideas, precisely because they keep no record.
 
 Candidate lines considered, scored, and rejected are documented in [drafts.md](drafts.md).
 
